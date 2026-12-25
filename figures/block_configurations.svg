@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" font-family="DejaVu Sans, sans-serif">
+<rect width="1200" height="760" fill="white"/>
+<text x="30" y="36" font-size="21" font-weight="bold">Erdős #713 partial: block configurations covered by Theorem 1, and two excluded ones</text>
+<text x="30" y="60" font-size="13" fill="#333">Red squares: hubs (side of size 2 of K₂,ₛ). Dark circles: spokes. Gold ring: the common vertex r of the large blocks.</text>
+<text x="30" y="100" font-size="17" font-weight="bold" fill="#1e8449">Covered: three C₄ blocks at one vertex (t = 2)</text>
+<text x="30" y="120" font-size="13" fill="#333">three pendant edges; in C₄ the two sides may be named freely</text>
+<line x1="110" y1="240" x2="245" y2="136" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="300" y1="160" x2="245" y2="136" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="245" cy="136" r="8" fill="#2c3e50"/>
+<line x1="110" y1="240" x2="245" y2="184" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="300" y1="160" x2="245" y2="184" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="245" cy="184" r="8" fill="#2c3e50"/>
+<rect x="292" y="152" width="16" height="16" fill="#c0392b"/>
+<line x1="110" y1="240" x2="285" y2="216" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="340" y1="240" x2="285" y2="216" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="285" cy="216" r="8" fill="#2c3e50"/>
+<line x1="110" y1="240" x2="285" y2="264" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="340" y1="240" x2="285" y2="264" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="285" cy="264" r="8" fill="#2c3e50"/>
+<rect x="332" y="232" width="16" height="16" fill="#c0392b"/>
+<line x1="110" y1="240" x2="245" y2="296" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="300" y1="320" x2="245" y2="296" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="245" cy="296" r="8" fill="#2c3e50"/>
+<line x1="110" y1="240" x2="245" y2="344" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="300" y1="320" x2="245" y2="344" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="245" cy="344" r="8" fill="#2c3e50"/>
+<rect x="292" y="312" width="16" height="16" fill="#c0392b"/>
+<circle cx="110" cy="240" r="15" fill="none" stroke="#d4ac0d" stroke-width="4"/>
+<rect x="102" y="232" width="16" height="16" fill="#c0392b"/>
+<line x1="340" y1="240" x2="385" y2="240" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="385" cy="240" r="8" fill="#2c3e50"/>
+<line x1="385" y1="240" x2="430" y2="240" stroke="#7f8c8d" stroke-width="2"/>
+<rect x="422" y="232" width="16" height="16" fill="#c0392b"/>
+<line x1="300" y1="320" x2="300" y2="352" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="300" cy="352" r="8" fill="#2c3e50"/>
+<text x="30" y="345" font-size="13" fill="#333">|V| = 13, |E| = 15 in the certificate embedding</text>
+<text x="620" y="100" font-size="17" font-weight="bold" fill="#1e8449">Covered: two K₂,₃ blocks sharing a hub (t = 3)</text>
+<text x="620" y="120" font-size="13" fill="#333">C₄ blocks and edges may attach anywhere</text>
+<rect x="922" y="222" width="16" height="16" fill="#c0392b"/>
+<line x1="760" y1="230" x2="885.0" y2="175.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="930" y1="230" x2="885.0" y2="175.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="885.0" cy="175.0" r="8" fill="#2c3e50"/>
+<line x1="760" y1="230" x2="885.0" y2="230.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="930" y1="230" x2="885.0" y2="230.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="885.0" cy="230.0" r="8" fill="#2c3e50"/>
+<line x1="760" y1="230" x2="885.0" y2="285.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="930" y1="230" x2="885.0" y2="285.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="885.0" cy="285.0" r="8" fill="#2c3e50"/>
+<circle cx="760" cy="230" r="15" fill="none" stroke="#d4ac0d" stroke-width="4"/>
+<rect x="752" y="222" width="16" height="16" fill="#c0392b"/>
+<rect x="602" y="222" width="16" height="16" fill="#c0392b"/>
+<line x1="760" y1="230" x2="645.0" y2="175.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="610" y1="230" x2="645.0" y2="175.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="645.0" cy="175.0" r="8" fill="#2c3e50"/>
+<line x1="760" y1="230" x2="645.0" y2="230.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="610" y1="230" x2="645.0" y2="230.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="645.0" cy="230.0" r="8" fill="#2c3e50"/>
+<line x1="760" y1="230" x2="645.0" y2="285.0" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="610" y1="230" x2="645.0" y2="285.0" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="645.0" cy="285.0" r="8" fill="#2c3e50"/>
+<circle cx="760" cy="230" r="15" fill="none" stroke="#d4ac0d" stroke-width="4"/>
+<rect x="752" y="222" width="16" height="16" fill="#c0392b"/>
+<line x1="930" y1="230" x2="980" y2="200" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="930" y1="230" x2="980" y2="260" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="980" y1="200" x2="1025" y2="230" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="980" y1="260" x2="1025" y2="230" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="980" cy="200" r="8" fill="#2c3e50"/>
+<circle cx="980" cy="260" r="8" fill="#2c3e50"/>
+<rect x="1017" y="222" width="16" height="16" fill="#c0392b"/>
+<text x="620" y="345" font-size="13" fill="#333">hub role: r is on the side of size 2 in every large block</text>
+<text x="30" y="400" font-size="17" font-weight="bold" fill="#1e8449">Covered: two K₂,₃ blocks sharing a spoke (t = 3)</text>
+<text x="30" y="420" font-size="13" fill="#333">spoke role: r is on the side of size s in every large block</text>
+<line x1="290" y1="540" x2="460" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="290" y1="540" x2="460" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="434.5" y1="501.5" x2="460" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="434.5" y1="501.5" x2="460" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="434.5" cy="501.5" r="8" fill="#2c3e50"/>
+<line x1="434.5" y1="578.5" x2="460" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="434.5" y1="578.5" x2="460" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="434.5" cy="578.5" r="8" fill="#2c3e50"/>
+<rect x="452" y="462" width="16" height="16" fill="#c0392b"/>
+<rect x="452" y="602" width="16" height="16" fill="#c0392b"/>
+<circle cx="290" cy="540" r="15" fill="none" stroke="#d4ac0d" stroke-width="4"/>
+<circle cx="290" cy="540" r="8" fill="#2c3e50"/>
+<line x1="290" y1="540" x2="120" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="290" y1="540" x2="120" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="145.5" y1="501.5" x2="120" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="145.5" y1="501.5" x2="120" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="145.5" cy="501.5" r="8" fill="#2c3e50"/>
+<line x1="145.5" y1="578.5" x2="120" y2="470" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="145.5" y1="578.5" x2="120" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="145.5" cy="578.5" r="8" fill="#2c3e50"/>
+<rect x="112" y="462" width="16" height="16" fill="#c0392b"/>
+<rect x="112" y="602" width="16" height="16" fill="#c0392b"/>
+<circle cx="290" cy="540" r="15" fill="none" stroke="#d4ac0d" stroke-width="4"/>
+<circle cx="290" cy="540" r="8" fill="#2c3e50"/>
+<text x="30" y="665" font-size="13" fill="#333">the spoke case is the new counting step (total codegree excess)</text>
+<text x="620" y="400" font-size="17" font-weight="bold" fill="#a93226">Not covered: chain, and hub-to-spoke gluing</text>
+<text x="620" y="420" font-size="13" fill="#333">large blocks share no vertex in one common role</text>
+<line x1="660" y1="500" x2="710.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="760" y1="500" x2="710.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="710.0" cy="472" r="8" fill="#2c3e50"/>
+<line x1="660" y1="500" x2="710.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="760" y1="500" x2="710.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="710.0" cy="528" r="8" fill="#2c3e50"/>
+<rect x="652" y="492" width="16" height="16" fill="#c0392b"/>
+<rect x="752" y="492" width="16" height="16" fill="#c0392b"/>
+<line x1="760" y1="500" x2="810.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="860" y1="500" x2="810.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="810.0" cy="472" r="8" fill="#2c3e50"/>
+<line x1="760" y1="500" x2="810.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="860" y1="500" x2="810.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="810.0" cy="528" r="8" fill="#2c3e50"/>
+<rect x="752" y="492" width="16" height="16" fill="#c0392b"/>
+<rect x="852" y="492" width="16" height="16" fill="#c0392b"/>
+<line x1="860" y1="500" x2="910.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="960" y1="500" x2="910.0" y2="472" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="910.0" cy="472" r="8" fill="#2c3e50"/>
+<line x1="860" y1="500" x2="910.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="960" y1="500" x2="910.0" y2="528" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="910.0" cy="528" r="8" fill="#2c3e50"/>
+<rect x="852" y="492" width="16" height="16" fill="#c0392b"/>
+<rect x="952" y="492" width="16" height="16" fill="#c0392b"/>
+<text x="660" y="560" font-size="13" fill="#333">chain of three K₂,₃: consecutive blocks share a hub, no common vertex</text>
+<line x1="700" y1="640" x2="760" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="820" y1="640" x2="760" y2="610" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="760" cy="610" r="8" fill="#2c3e50"/>
+<line x1="700" y1="640" x2="760" y2="670" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="820" y1="640" x2="760" y2="670" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="760" cy="670" r="8" fill="#2c3e50"/>
+<rect x="692" y="632" width="16" height="16" fill="#c0392b"/>
+<line x1="820" y1="640" x2="900" y2="595" stroke="#7f8c8d" stroke-width="2"/>
+<rect x="892" y="587" width="16" height="16" fill="#c0392b"/>
+<line x1="820" y1="640" x2="900" y2="685" stroke="#7f8c8d" stroke-width="2"/>
+<rect x="892" y="677" width="16" height="16" fill="#c0392b"/>
+<line x1="900" y1="595" x2="950" y2="640" stroke="#7f8c8d" stroke-width="2"/>
+<line x1="900" y1="685" x2="950" y2="640" stroke="#7f8c8d" stroke-width="2"/>
+<circle cx="950" cy="640" r="8" fill="#2c3e50"/>
+<circle cx="820" cy="640" r="8" fill="#2c3e50"/>
+<text x="660" y="715" font-size="13" fill="#333">two K₂,₃ glued hub-to-spoke: shared vertex is a hub on the left, a spoke on the right</text>
+<text x="30" y="740" font-size="12" fill="#555">Schematic drawings; the proof and the exact checks are in SUBMISSION_DRAFT.md and checks/witness.py.</text>
+</svg>

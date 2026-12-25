@@ -1,0 +1,143 @@
+{
+  "problem": 713,
+  "checked_at": "2026-12-25T12:41:15+01:00",
+  "oeis_ids": [],
+  "has_blockers": false,
+  "blockers": [],
+  "warnings": [
+    "formal-conjectures-ai-review has audits dir: ['Erdos713-erdos_713-parts-i.json', 'Erdos713-erdos_713-parts-ii.json']"
+  ],
+  "sources": {
+    "erdosproblemaday": {
+      "ok": true,
+      "status": 200,
+      "url": "https://erdosproblemaday.com/problem/713",
+      "badges": [
+        "OPEN"
+      ],
+      "snippet": "Erd\u0151s Problem #713: Tur\u00e1n numbers of bipartite graphs \u2014 Open \u00b7 $500 Erd\u0151s Problem a Day the open tracker \u2630 Board Guide Submit Submissions Our attempts About The board / graph theory / #713 Erd\u0151s Problem #713 Asks whether every bipartite graph with at least two edges has an extremal number asymptotic to c times n to the alpha, for some c above 0 and alpha from 1 up to, but excluding, 2. Our one-line summary. The formal statement is below. OPEN database updated 2025-08-31 No proof or disproof is known, and it isn't known whether a finite computation could settle it. What the community database records, not our verdict. erdosproblems.com no longer shows statuses ( why ). Is it true that, for every bipartite graph \\(G\\), there exists some \\(\\alpha\\in [1,2)\\) and \\(c>0\\) such that \\[\\mathrm{ex}(n;G)\\sim cn^\\alpha?\\] The condition that \\(G\\) have at least two edges excludes degenerate forbidde"
+    },
+    "formal_conjectures_file": {
+      "ok": true,
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/google-deepmind/formal-conjectures/main/FormalConjectures/ErdosProblems/713.lean",
+      "exists": true,
+      "categories": [
+        "research open, question, AMS 5"
+      ],
+      "main_categories": [
+        "research open, question, AMS 5"
+      ],
+      "variant_categories": [],
+      "declarations": [
+        {
+          "decl": "erdos_713.parts.i",
+          "category": "research open, question, AMS 5",
+          "is_main": true
+        },
+        {
+          "decl": "erdos_713.parts.ii",
+          "category": "research open, question, AMS 5",
+          "is_main": true
+        }
+      ]
+    },
+    "ai_review_dir": {
+      "ok": true,
+      "status": 200,
+      "exists": true,
+      "files": [
+        "Erdos713-erdos_713-parts-i.json",
+        "Erdos713-erdos_713-parts-ii.json"
+      ]
+    },
+    "ai_review_prs": {
+      "ok": true,
+      "status": 200,
+      "repo": "BoltonBailey/formal-conjectures-ai-review",
+      "total": 0,
+      "items": []
+    },
+    "erdosproblems": {
+      "ok": true,
+      "status": 200,
+      "url": "https://www.erdosproblems.com/713",
+      "oeis_ids": [],
+      "formalised": true,
+      "snippet": "713 | Erd\u0151s Problems Forum Inbox Favourites Tags More FAQ Prizes Problem Lists Definitions Links Forum Menu Inbox Favourites Tags FAQ Prizes Problem Lists Definitions Links Go Go Random $500 Is it true that, for every bipartite graph $G$, there exists some $\\alpha\\in [1,2)$ and $c>0$ such that\\[\\mathrm{ex}(n;G)\\sim cn^\\alpha?\\]Must $\\alpha$ be rational? #713 : [ErSi70,p.379] [Er74c,p.78] [Er75] [Er78,p.30] [Er81,p.30] [ErSi84] [Er91] graph theory | turan number A problem of Erd\u0151s and Simonovits. Erd\u0151s sometimes asked this in the weaker version with just\\[\\mathrm{ex}(n;G)\\asymp n^{\\alpha}.\\]Erd\u0151s [Er67d] had initially conjectured that, for any bipartite graph $G$, $\\mathrm{ex}(n;G)\\sim cn^{\\alpha}$ for some constant $c>0$ and $\\alpha$ of the shape $1+\\frac{1}{k}$ or $2-\\frac{1}{k}$ for some"
+    },
+    "arxiv": {
+      "ok": true,
+      "status": 200,
+      "entries": []
+    },
+    "formal_conjectures_prs": {
+      "ok": true,
+      "status": 200,
+      "repo": "google-deepmind/formal-conjectures",
+      "total": 2,
+      "items": [
+        {
+          "number": 11437,
+          "state": "open",
+          "title": "Formalize the Kawaguchi-Silverman Conjecture (KSC)",
+          "url": "https://github.com/google-deepmind/formal-conjectures/pull/11437",
+          "updated_at": "2026-12-23T19:36:26Z"
+        },
+        {
+          "number": 5229,
+          "state": "closed",
+          "title": "feat(ErdosProblems): add 18 problems",
+          "url": "https://github.com/google-deepmind/formal-conjectures/pull/5229",
+          "updated_at": "2026-09-07T15:32:44Z"
+        }
+      ]
+    },
+    "zenodo": {
+      "ok": true,
+      "status": 200,
+      "hits": [
+        {
+          "title": "Cryptic Binding Pockets in Proteins: Integrating Artificial Intelligence, Molecular Dynamics, and Structure-Guided Drug Discovery",
+          "doi": "10.54105/ijapsr.B4127.07020227",
+          "created": "2026-12-25",
+          "url": "https://zenodo.org/records/25623769"
+        },
+        {
+          "title": "Erd\u0151s's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d \u2265 2",
+          "doi": "10.5281/zenodo.25610588",
+          "created": "2026-12-24",
+          "url": "https://zenodo.org/records/25610588"
+        },
+        {
+          "title": "Uniform Conditional Finiteness for Erd\u0151s Problem #931",
+          "doi": "10.5281/zenodo.25610228",
+          "created": "2026-12-24",
+          "url": "https://zenodo.org/records/25610228"
+        },
+        {
+          "title": "Exact Uniform Counterexamples to the Bunkbed Conjecture on 54 Vertices, 57 Planar Vertices, and 397 Vertices with Random Posts",
+          "doi": "10.5281/zenodo.25601973",
+          "created": "2026-12-24",
+          "url": "https://zenodo.org/records/25601973"
+        },
+        {
+          "title": "Almost-linear upper bounds for halving lines and planar k-sets",
+          "doi": "10.5281/zenodo.25601949",
+          "created": "2026-12-24",
+          "url": "https://zenodo.org/records/25601949"
+        }
+      ]
+    },
+    "palomar": {
+      "ok": true,
+      "status": 200,
+      "url": "https://data.palomar-registry.org/api/v1/results?q=Erdos%20713",
+      "hits": 0,
+      "matches": [],
+      "cited": [],
+      "errors": []
+    },
+    "oeis": {}
+  }
+}

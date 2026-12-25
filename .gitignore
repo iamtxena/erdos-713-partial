@@ -1,0 +1,12 @@
+.lake/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.log
+/rounds/
+/BRIEF.md
+/SPRINT_STATUS.json
+/POST_REVIEW_STATUS.json
+/POST_REVIEW.md
+/attempts.tsv
